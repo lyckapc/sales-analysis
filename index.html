@@ -4,9 +4,17 @@
     <div class="sample-heading">
       <p class="sample-kicker">売上管理</p>
       <h1>経営ダッシュボード</h1>
-      <p class="sample-period">2026年1月〜12月20日 <span>／ 2025年1月〜12月末</span></p>
+      <p class="sample-period" data-dashboard-year="2026">2026年1月〜12月20日 <span>／ 2025年1月〜12月末</span></p>
+      <p class="sample-period" data-dashboard-year="2027" hidden>2027年 <span>／ 前年の参考実績 2026年</span></p>
     </div>
-    <span class="sample-tag">税抜</span>
+    <div class="actual-header-actions">
+      <span class="sample-tag">税抜</span>
+      <label for="actual-dashboard-year">対象年</label>
+      <select id="actual-dashboard-year">
+        <option value="2026" selected>2026年</option>
+        <option value="2027">2027年</option>
+      </select>
+    </div>
   </header>
   <div class="sample-body">
     <div class="sample-nav" role="tablist" aria-label="分析ページ">
@@ -16,74 +24,95 @@
     </div>
 
     <section id="sample-sales" role="tabpanel" aria-labelledby="sample-sales-tab">
+      <div data-dashboard-year="2026">
 <div class="sample-metrics three"><article class="sample-metric"><h2>売上</h2><p class="sample-value">4,470.9<span>万円</span></p><p class="sample-caption">前年 4,738.8万円 <strong>-5.7%</strong></p></article><article class="sample-metric"><h2>売上目標</h2><p class="sample-value">5,272.7<span>万円</span></p><p class="sample-caption">前年 5,454.5万円 <strong>-3.3%</strong></p></article><article class="sample-metric"><h2>目標達成率</h2><p class="sample-value">84.8<span>%</span></p><p class="sample-caption">前年 86.9% <strong>-2.1 pt</strong></p></article></div>
-<div class="sample-sales-panels"><section id="sample-average-ticket" class="sample-panel "><h2>年間平均客単価</h2><div class="sample-ticket-row service"><span>技売</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:91.6809450086698%"></span></div><strong>9,168円</strong></div><div class="sample-ticket-row total"><span>総売</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:100%"></span></div><strong>10,152円</strong></div><div class="sample-ticket-row retail"><span>新規単価</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:62.1891364449504%"></span></div><strong>6,219円</strong></div></section><figure class="sample-panel sample-sales-chart" aria-labelledby="sample-chart-title"><div class="sample-chart-header"><h2 id="sample-chart-title">月別の売上・前年・目標</h2><ul class="sample-sales-key" aria-label="売上グラフの凡例"><li class="current"><strong>2026年実績</strong><span class="service">技売</span><span class="retail">店販</span></li><li class="previous"><strong>2025年実績</strong><span class="service">技売</span><span class="retail">店販</span></li><li class="target"><strong>2026年目標</strong><span class="service">総売上</span></li></ul></div><p class="sample-chart-unit">万円</p><div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="1月 2026年実績 300.6万円、2025年実績 290.4万円、2026年目標 323.1万円、2026年の店販比 6.8%、前年比 +3.5%、目標達成率 93.0%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="301" style="--height:37.570806818181815%; --retail-share:6.76888577960826%"></div><div class="sample-bar previous" data-amount="290" style="--height:36.30080681818182%; --retail-share:7.5327025977071%"></div><div class="sample-bar target" data-amount="323" style="--height:40.39098067337303%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>1月</strong><div class="sample-month-comparison"><span>前年比 <b>+3.5%</b></span><span>店販比 <b>6.8%</b></span></div><span>目標達成率 93.0%</span></div></div><div class="sample-chart-group" role="group" aria-label="2月 2026年実績 292.4万円、2025年実績 348.9万円、2026年目標 388.2万円、2026年の店販比 4.6%、前年比 -16.2%、目標達成率 75.3%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="292" style="--height:36.555840909090904%; --retail-share:4.556354319698942%"></div><div class="sample-bar previous" data-amount="349" style="--height:43.6093409090909%; --retail-share:7.988749282758958%"></div><div class="sample-bar target" data-amount="388" style="--height:48.52299990631035%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>2月</strong><div class="sample-month-comparison"><span>前年比 <b>-16.2%</b></span><span>店販比 <b>4.6%</b></span></div><span>目標達成率 75.3%</span></div></div><div class="sample-chart-group" role="group" aria-label="3月 2026年実績 413.9万円、2025年実績 458.0万円、2026年目標 509.6万円、2026年の店販比 6.7%、前年比 -9.6%、目標達成率 81.2%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="414" style="--height:51.73632954545454%; --retail-share:6.728237608661225%"></div><div class="sample-bar previous" data-amount="458" style="--height:57.245795454545444%; --retail-share:7.2780255794887685%"></div><div class="sample-bar target" data-amount="510" style="--height:63.695934622541316%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>3月</strong><div class="sample-month-comparison"><span>前年比 <b>-9.6%</b></span><span>店販比 <b>6.7%</b></span></div><span>目標達成率 81.2%</span></div></div></div></div>
-<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="4月 2026年実績 348.3万円、2025年実績 349.2万円、2026年目標 388.6万円、2026年の店販比 5.8%、前年比 -0.3%、目標達成率 89.6%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="348" style="--height:43.53573863636363%; --retail-share:5.8499482530679465%"></div><div class="sample-bar previous" data-amount="349" style="--height:43.65228409090909%; --retail-share:4.5261090940518836%"></div><div class="sample-bar target" data-amount="389" style="--height:48.570781688009006%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>4月</strong><div class="sample-month-comparison"><span>前年比 <b>-0.3%</b></span><span>店販比 <b>5.8%</b></span></div><span>目標達成率 89.6%</span></div></div><div class="sample-chart-group" role="group" aria-label="5月 2026年実績 395.0万円、2025年実績 376.1万円、2026年目標 418.4万円、2026年の店販比 8.6%、前年比 +5.0%、目標達成率 94.4%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="395" style="--height:49.37649999999999%; --retail-share:8.642499238227975%"></div><div class="sample-bar previous" data-amount="376" style="--height:47.007965909090906%; --retail-share:3.685811471508335%"></div><div class="sample-bar target" data-amount="418" style="--height:52.30456314755179%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>5月</strong><div class="sample-month-comparison"><span>前年比 <b>+5.0%</b></span><span>店販比 <b>8.6%</b></span></div><span>目標達成率 94.4%</span></div></div><div class="sample-chart-group" role="group" aria-label="6月 2026年実績 380.8万円、2025年実績 393.4万円、2026年目標 437.7万円、2026年の店販比 6.5%、前年比 -3.2%、目標達成率 87.0%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="381" style="--height:47.601272727272715%; --retail-share:6.51682346155756%"></div><div class="sample-bar previous" data-amount="393" style="--height:49.170943181818174%; --retail-share:7.444044350841902%"></div><div class="sample-bar target" data-amount="438" style="--height:54.71125271941866%; --retail-share:0%"></div></div>
+<div class="sample-sales-panels"><section id="sample-average-ticket" class="sample-panel "><h2>年間平均客単価</h2><div class="sample-ticket-row service"><span>技売</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:91.6809450086698%"></span></div><strong>9,168円</strong></div><div class="sample-ticket-row total"><span>総売</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:100%"></span></div><strong>10,152円</strong></div><div class="sample-ticket-row retail"><span>新規単価</span><div class="sample-progress-track" aria-hidden="true"><span style="--progress:62.1891364449504%"></span></div><strong>6,219円</strong></div></section><figure class="sample-panel sample-sales-chart" aria-labelledby="sample-chart-title"><div class="sample-chart-header"><h2 id="sample-chart-title">月別の売上・前年・目標</h2><ul class="sample-sales-key" aria-label="売上グラフの凡例"><li class="current"><strong>2026年実績</strong><span class="service">技売</span><span class="retail">店販</span></li><li class="previous"><strong>2025年実績</strong><span class="service">技売</span><span class="retail">店販</span></li><li class="target"><strong>2026年目標</strong><span class="service">技売</span><span class="retail">店販</span></li></ul></div><p class="sample-chart-unit">万円</p><div class="actual-sales-plots" role="region" aria-label="月別売上の棒グラフ" tabindex="0"><div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="1月 2026年実績 合計 300.6万円（技売 280.2万円、店販 20.3万円）、2025年実績 合計 290.4万円（技売 268.5万円、店販 21.9万円）、2026年目標 合計 321.6万円（技売 289.5万円、店販 32.2万円）、2026年の店販比 6.8%、前年比 +3.5%、目標達成率 93.4%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="300.6" style="--height:37.570806818181815%; --retail-share:6.76888577960826%"></div><div class="sample-bar previous" data-amount="290.4" style="--height:36.30080681818182%; --retail-share:7.5327025977071%"></div><div class="sample-bar target" data-amount="321.6" style="--height:40.20454545454545%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">280.2</span><span class="actual-bar-retail">20.3</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">268.5</span><span class="actual-bar-retail">21.9</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">289.5</span><span class="actual-bar-retail">32.2</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>1月</strong><div class="sample-month-comparison"><span>前年比 <b>+3.5%</b></span><span>店販比 <b>6.8%</b></span></div><span>目標達成率 93.4%</span></div></div><div class="sample-chart-group" role="group" aria-label="2月 2026年実績 合計 292.4万円（技売 279.1万円、店販 13.3万円）、2025年実績 合計 348.9万円（技売 321.0万円、店販 27.9万円）、2026年目標 合計 390.2万円（技売 351.2万円、店販 39.0万円）、2026年の店販比 4.6%、前年比 -16.2%、目標達成率 75.0%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="292.4" style="--height:36.555840909090904%; --retail-share:4.556354319698942%"></div><div class="sample-bar previous" data-amount="348.9" style="--height:43.6093409090909%; --retail-share:7.988749282758958%"></div><div class="sample-bar target" data-amount="390.2" style="--height:48.772727272727266%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">279.1</span><span class="actual-bar-retail">13.3</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">321.0</span><span class="actual-bar-retail">27.9</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">351.2</span><span class="actual-bar-retail">39.0</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>2月</strong><div class="sample-month-comparison"><span>前年比 <b>-16.2%</b></span><span>店販比 <b>4.6%</b></span></div><span>目標達成率 75.0%</span></div></div><div class="sample-chart-group" role="group" aria-label="3月 2026年実績 合計 413.9万円（技売 386.0万円、店販 27.8万円）、2025年実績 合計 458.0万円（技売 424.6万円、店販 33.3万円）、2026年目標 合計 511.5万円（技売 460.3万円、店販 51.1万円）、2026年の店販比 6.7%、前年比 -9.6%、目標達成率 80.9%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="413.9" style="--height:51.73632954545454%; --retail-share:6.728237608661225%"></div><div class="sample-bar previous" data-amount="458.0" style="--height:57.245795454545444%; --retail-share:7.2780255794887685%"></div><div class="sample-bar target" data-amount="511.5" style="--height:63.931818181818166%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">386.0</span><span class="actual-bar-retail">27.8</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">424.6</span><span class="actual-bar-retail">33.3</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">460.3</span><span class="actual-bar-retail">51.1</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>3月</strong><div class="sample-month-comparison"><span>前年比 <b>-9.6%</b></span><span>店販比 <b>6.7%</b></span></div><span>目標達成率 80.9%</span></div></div></div></div>
+<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="4月 2026年実績 合計 348.3万円（技売 327.9万円、店販 20.4万円）、2025年実績 合計 349.2万円（技売 333.4万円、店販 15.8万円）、2026年目標 合計 390.2万円（技売 351.2万円、店販 39.0万円）、2026年の店販比 5.8%、前年比 -0.3%、目標達成率 89.3%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="348.3" style="--height:43.53573863636363%; --retail-share:5.8499482530679465%"></div><div class="sample-bar previous" data-amount="349.2" style="--height:43.65228409090909%; --retail-share:4.5261090940518836%"></div><div class="sample-bar target" data-amount="390.2" style="--height:48.772727272727266%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">327.9</span><span class="actual-bar-retail">20.4</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">333.4</span><span class="actual-bar-retail">15.8</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">351.2</span><span class="actual-bar-retail">39.0</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>4月</strong><div class="sample-month-comparison"><span>前年比 <b>-0.3%</b></span><span>店販比 <b>5.8%</b></span></div><span>目標達成率 89.3%</span></div></div><div class="sample-chart-group" role="group" aria-label="5月 2026年実績 合計 395.0万円（技売 360.9万円、店販 34.1万円）、2025年実績 合計 376.1万円（技売 362.2万円、店販 13.9万円）、2026年目標 合計 416.5万円（技売 374.9万円、店販 41.7万円）、2026年の店販比 8.6%、前年比 +5.0%、目標達成率 94.8%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="395.0" style="--height:49.37649999999999%; --retail-share:8.642499238227975%"></div><div class="sample-bar previous" data-amount="376.1" style="--height:47.007965909090906%; --retail-share:3.685811471508335%"></div><div class="sample-bar target" data-amount="416.5" style="--height:52.06818181818181%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">360.9</span><span class="actual-bar-retail">34.1</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">362.2</span><span class="actual-bar-retail">13.9</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">374.9</span><span class="actual-bar-retail">41.7</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>5月</strong><div class="sample-month-comparison"><span>前年比 <b>+5.0%</b></span><span>店販比 <b>8.6%</b></span></div><span>目標達成率 94.8%</span></div></div><div class="sample-chart-group" role="group" aria-label="6月 2026年実績 合計 380.8万円（技売 356.0万円、店販 24.8万円）、2025年実績 合計 393.4万円（技売 364.1万円、店販 29.3万円）、2026年目標 合計 437.6万円（技売 393.9万円、店販 43.8万円）、2026年の店販比 6.5%、前年比 -3.2%、目標達成率 87.0%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="380.8" style="--height:47.601272727272715%; --retail-share:6.51682346155756%"></div><div class="sample-bar previous" data-amount="393.4" style="--height:49.170943181818174%; --retail-share:7.444044350841902%"></div><div class="sample-bar target" data-amount="437.6" style="--height:54.70454545454545%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">356.0</span><span class="actual-bar-retail">24.8</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">364.1</span><span class="actual-bar-retail">29.3</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">393.9</span><span class="actual-bar-retail">43.8</span></div></div>
 <div class="sample-month-detail" aria-hidden="true"><strong>6月</strong><div class="sample-month-comparison"><span>前年比 <b>-3.2%</b></span><span>店販比 <b>6.5%</b></span></div><span>目標達成率 87.0%</span></div></div></div></div>
-<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="7月 2026年実績 407.9万円、2025年実績 409.9万円、2026年目標 456.1万円、2026年の店販比 5.8%、前年比 -0.5%、目標達成率 89.4%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="408" style="--height:50.99047727272727%; --retail-share:5.821430115516221%"></div><div class="sample-bar previous" data-amount="410" style="--height:51.234886363636356%; --retail-share:5.885992986845345%"></div><div class="sample-bar target" data-amount="456" style="--height:57.00774958752694%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>7月</strong><div class="sample-month-comparison"><span>前年比 <b>-0.5%</b></span><span>店販比 <b>5.8%</b></span></div><span>目標達成率 89.4%</span></div></div><div class="sample-chart-group" role="group" aria-label="8月 2026年実績 410.5万円、2025年実績 439.2万円、2026年目標 488.7万円、2026年の店販比 3.3%、前年比 -6.5%、目標達成率 84.0%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="411" style="--height:51.316238636363636%; --retail-share:3.257629994404128%"></div><div class="sample-bar previous" data-amount="439" style="--height:54.90561363636363%; --retail-share:8.255468992862545%"></div><div class="sample-bar target" data-amount="489" style="--height:61.092074078510166%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>8月</strong><div class="sample-month-comparison"><span>前年比 <b>-6.5%</b></span><span>店販比 <b>3.3%</b></span></div><span>目標達成率 84.0%</span></div></div><div class="sample-chart-group" role="group" aria-label="9月 2026年実績 345.8万円、2025年実績 328.1万円、2026年目標 365.1万円、2026年の店販比 6.0%、前年比 +5.4%、目標達成率 94.7%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="346" style="--height:43.22030681818181%; --retail-share:6.041509843726132%"></div><div class="sample-bar previous" data-amount="328" style="--height:41.01555681818182%; --retail-share:6.411342259547306%"></div><div class="sample-bar target" data-amount="365" style="--height:45.63696259007259%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>9月</strong><div class="sample-month-comparison"><span>前年比 <b>+5.4%</b></span><span>店販比 <b>6.0%</b></span></div><span>目標達成率 94.7%</span></div></div></div></div>
-<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="10月 2026年実績 342.4万円、2025年実績 336.0万円、2026年目標 373.9万円、2026年の店販比 3.6%、前年比 +1.9%、目標達成率 91.6%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="342" style="--height:42.79947727272727%; --retail-share:3.570137060934792%"></div><div class="sample-bar previous" data-amount="336" style="--height:42.00511363636364%; --retail-share:3.987176885931096%"></div><div class="sample-bar target" data-amount="374" style="--height:46.738017189728666%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>10月</strong><div class="sample-month-comparison"><span>前年比 <b>+1.9%</b></span><span>店販比 <b>3.6%</b></span></div><span>目標達成率 91.6%</span></div></div><div class="sample-chart-group" role="group" aria-label="11月 2026年実績 455.2万円、2025年実績 400.4万円、2026年目標 445.5万円、2026年の店販比 21.2%、前年比 +13.7%、目標達成率 102.2%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="455" style="--height:56.89940909090908%; --retail-share:21.19086553862598%"></div><div class="sample-bar previous" data-amount="400" style="--height:50.0498409090909%; --retail-share:25.11646345256751%"></div><div class="sample-bar target" data-amount="446" style="--height:55.68917977470284%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>11月</strong><div class="sample-month-comparison"><span>前年比 <b>+13.7%</b></span><span>店販比 <b>21.2%</b></span></div><span>目標達成率 102.2%</span></div></div><div class="sample-chart-group" role="group" aria-label="12月 2026年実績 378.1万円、2025年実績 609.2万円、2026年目標 677.8万円、2026年の店販比 33.3%、前年比 -37.9%、目標達成率 55.8%">
-<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="378" style="--height:47.259465909090906%; --retail-share:33.25387193955611%"></div><div class="sample-bar previous" data-amount="609" style="--height:76.15022727272726%; --retail-share:29.811437320368526%"></div><div class="sample-bar target" data-amount="678" style="--height:84.73041311316359%; --retail-share:0%"></div></div>
-<div class="sample-month-detail" aria-hidden="true"><strong>12月</strong><div class="sample-month-comparison"><span>前年比 <b>-37.9%</b></span><span>店販比 <b>33.3%</b></span></div><span>目標達成率 55.8%</span></div></div></div></div>
-<details class="sample-breakdown"><summary>月別の技売・店販の金額（万円）</summary><div class="actual-table-wrap"><table class="sample-table"><thead><tr><th scope="col">月・区分</th><th scope="col">技売</th><th scope="col">店販</th><th scope="col">総売上</th></tr></thead><tbody><tr><th scope="row">1月 2026年実績</th><td>280.2</td><td>20.3</td><td>300.6</td></tr>
+<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="7月 2026年実績 合計 407.9万円（技売 384.2万円、店販 23.7万円）、2025年実績 合計 409.9万円（技売 385.8万円、店販 24.1万円）、2026年目標 合計 453.5万円（技売 408.1万円、店販 45.3万円）、2026年の店販比 5.8%、前年比 -0.5%、目標達成率 90.0%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="407.9" style="--height:50.99047727272727%; --retail-share:5.821430115516221%"></div><div class="sample-bar previous" data-amount="409.9" style="--height:51.234886363636356%; --retail-share:5.885992986845345%"></div><div class="sample-bar target" data-amount="453.5" style="--height:56.68181818181817%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">384.2</span><span class="actual-bar-retail">23.7</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">385.8</span><span class="actual-bar-retail">24.1</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">408.1</span><span class="actual-bar-retail">45.3</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>7月</strong><div class="sample-month-comparison"><span>前年比 <b>-0.5%</b></span><span>店販比 <b>5.8%</b></span></div><span>目標達成率 90.0%</span></div></div><div class="sample-chart-group" role="group" aria-label="8月 2026年実績 合計 410.5万円（技売 397.2万円、店販 13.4万円）、2025年実績 合計 439.2万円（技売 403.0万円、店販 36.3万円）、2026年目標 合計 490.4万円（技売 441.3万円、店販 49.0万円）、2026年の店販比 3.3%、前年比 -6.5%、目標達成率 83.7%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="410.5" style="--height:51.316238636363636%; --retail-share:3.257629994404128%"></div><div class="sample-bar previous" data-amount="439.2" style="--height:54.90561363636363%; --retail-share:8.255468992862545%"></div><div class="sample-bar target" data-amount="490.4" style="--height:61.29545454545454%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">397.2</span><span class="actual-bar-retail">13.4</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">403.0</span><span class="actual-bar-retail">36.3</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">441.3</span><span class="actual-bar-retail">49.0</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>8月</strong><div class="sample-month-comparison"><span>前年比 <b>-6.5%</b></span><span>店販比 <b>3.3%</b></span></div><span>目標達成率 83.7%</span></div></div><div class="sample-chart-group" role="group" aria-label="9月 2026年実績 合計 345.8万円（技売 324.9万円、店販 20.9万円）、2025年実績 合計 328.1万円（技売 307.1万円、店販 21.0万円）、2026年目標 合計 363.8万円（技売 327.4万円、店販 36.4万円）、2026年の店販比 6.0%、前年比 +5.4%、目標達成率 95.0%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="345.8" style="--height:43.22030681818181%; --retail-share:6.041509843726132%"></div><div class="sample-bar previous" data-amount="328.1" style="--height:41.01555681818182%; --retail-share:6.411342259547306%"></div><div class="sample-bar target" data-amount="363.8" style="--height:45.477272727272734%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">324.9</span><span class="actual-bar-retail">20.9</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">307.1</span><span class="actual-bar-retail">21.0</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">327.4</span><span class="actual-bar-retail">36.4</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>9月</strong><div class="sample-month-comparison"><span>前年比 <b>+5.4%</b></span><span>店販比 <b>6.0%</b></span></div><span>目標達成率 95.0%</span></div></div></div></div>
+<div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>800</span><span>600</span><span>400</span><span>200</span><span>0</span></div><div class="sample-chart-months"><div class="sample-chart-group" role="group" aria-label="10月 2026年実績 合計 342.4万円（技売 330.2万円、店販 12.2万円）、2025年実績 合計 336.0万円（技売 322.6万円、店販 13.4万円）、2026年目標 合計 374.4万円（技売 336.9万円、店販 37.4万円）、2026年の店販比 3.6%、前年比 +1.9%、目標達成率 91.5%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="342.4" style="--height:42.79947727272727%; --retail-share:3.570137060934792%"></div><div class="sample-bar previous" data-amount="336.0" style="--height:42.00511363636364%; --retail-share:3.987176885931096%"></div><div class="sample-bar target" data-amount="374.4" style="--height:46.79545454545454%; --retail-share:10.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">330.2</span><span class="actual-bar-retail">12.2</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">322.6</span><span class="actual-bar-retail">13.4</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">336.9</span><span class="actual-bar-retail">37.4</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>10月</strong><div class="sample-month-comparison"><span>前年比 <b>+1.9%</b></span><span>店販比 <b>3.6%</b></span></div><span>目標達成率 91.5%</span></div></div><div class="sample-chart-group" role="group" aria-label="11月 2026年実績 合計 455.2万円（技売 358.7万円、店販 96.5万円）、2025年実績 合計 400.4万円（技売 299.8万円、店販 100.6万円）、2026年目標 合計 442.9万円（技売 354.3万円、店販 88.6万円）、2026年の店販比 21.2%、前年比 +13.7%、目標達成率 102.8%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="455.2" style="--height:56.89940909090908%; --retail-share:21.19086553862598%"></div><div class="sample-bar previous" data-amount="400.4" style="--height:50.0498409090909%; --retail-share:25.11646345256751%"></div><div class="sample-bar target" data-amount="442.9" style="--height:55.36363636363636%; --retail-share:20.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">358.7</span><span class="actual-bar-retail">96.5</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">299.8</span><span class="actual-bar-retail">100.6</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">354.3</span><span class="actual-bar-retail">88.6</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>11月</strong><div class="sample-month-comparison"><span>前年比 <b>+13.7%</b></span><span>店販比 <b>21.2%</b></span></div><span>目標達成率 102.8%</span></div></div><div class="sample-chart-group" role="group" aria-label="12月 2026年実績 合計 378.1万円（技売 252.4万円、店販 125.7万円）、2025年実績 合計 609.2万円（技売 427.6万円、店販 181.6万円）、2026年目標 合計 680.2万円（技売 510.1万円、店販 170.0万円）、2026年の店販比 33.3%、前年比 -37.9%、目標達成率 55.6%">
+<div class="sample-bars" aria-hidden="true"><div class="sample-bar current" data-amount="378.1" style="--height:47.259465909090906%; --retail-share:33.25387193955611%"></div><div class="sample-bar previous" data-amount="609.2" style="--height:76.15022727272726%; --retail-share:29.811437320368526%"></div><div class="sample-bar target" data-amount="680.2" style="--height:85.02272727272728%; --retail-share:25.0%"></div></div>
+<div class="sample-bar-labels" aria-hidden="true"><div class="actual-bar-label current"><span class="actual-bar-year">2026年</span><span class="actual-bar-service">252.4</span><span class="actual-bar-retail">125.7</span></div><div class="actual-bar-label previous"><span class="actual-bar-year">2025年</span><span class="actual-bar-service">427.6</span><span class="actual-bar-retail">181.6</span></div><div class="actual-bar-label target"><span class="actual-bar-year">2026年<small>目標</small></span><span class="actual-bar-service">510.1</span><span class="actual-bar-retail">170.0</span></div></div>
+<div class="sample-month-detail" aria-hidden="true"><strong>12月</strong><div class="sample-month-comparison"><span>前年比 <b>-37.9%</b></span><span>店販比 <b>33.3%</b></span></div><span>目標達成率 55.6%</span></div></div></div></div>
+</div><details class="sample-breakdown"><summary>月別の技売・店販の金額（万円）</summary><div class="actual-table-wrap"><table class="sample-table"><thead><tr><th scope="col">月・区分</th><th scope="col">技売</th><th scope="col">店販</th><th scope="col">総売上</th></tr></thead><tbody><tr><th scope="row">1月 2026年実績</th><td>280.2</td><td>20.3</td><td>300.6</td></tr>
 <tr><th scope="row">1月 2025年実績</th><td>268.5</td><td>21.9</td><td>290.4</td></tr>
-<tr><th scope="row">1月 2026年目標</th><td>—</td><td>—</td><td>323.1</td></tr>
+<tr><th scope="row">1月 2026年目標</th><td>289.5</td><td>32.2</td><td>321.6</td></tr>
 <tr><th scope="row">2月 2026年実績</th><td>279.1</td><td>13.3</td><td>292.4</td></tr>
 <tr><th scope="row">2月 2025年実績</th><td>321.0</td><td>27.9</td><td>348.9</td></tr>
-<tr><th scope="row">2月 2026年目標</th><td>—</td><td>—</td><td>388.2</td></tr>
+<tr><th scope="row">2月 2026年目標</th><td>351.2</td><td>39.0</td><td>390.2</td></tr>
 <tr><th scope="row">3月 2026年実績</th><td>386.0</td><td>27.8</td><td>413.9</td></tr>
 <tr><th scope="row">3月 2025年実績</th><td>424.6</td><td>33.3</td><td>458.0</td></tr>
-<tr><th scope="row">3月 2026年目標</th><td>—</td><td>—</td><td>509.6</td></tr>
+<tr><th scope="row">3月 2026年目標</th><td>460.3</td><td>51.1</td><td>511.5</td></tr>
 <tr><th scope="row">4月 2026年実績</th><td>327.9</td><td>20.4</td><td>348.3</td></tr>
 <tr><th scope="row">4月 2025年実績</th><td>333.4</td><td>15.8</td><td>349.2</td></tr>
-<tr><th scope="row">4月 2026年目標</th><td>—</td><td>—</td><td>388.6</td></tr>
+<tr><th scope="row">4月 2026年目標</th><td>351.2</td><td>39.0</td><td>390.2</td></tr>
 <tr><th scope="row">5月 2026年実績</th><td>360.9</td><td>34.1</td><td>395.0</td></tr>
 <tr><th scope="row">5月 2025年実績</th><td>362.2</td><td>13.9</td><td>376.1</td></tr>
-<tr><th scope="row">5月 2026年目標</th><td>—</td><td>—</td><td>418.4</td></tr>
+<tr><th scope="row">5月 2026年目標</th><td>374.9</td><td>41.7</td><td>416.5</td></tr>
 <tr><th scope="row">6月 2026年実績</th><td>356.0</td><td>24.8</td><td>380.8</td></tr>
 <tr><th scope="row">6月 2025年実績</th><td>364.1</td><td>29.3</td><td>393.4</td></tr>
-<tr><th scope="row">6月 2026年目標</th><td>—</td><td>—</td><td>437.7</td></tr>
+<tr><th scope="row">6月 2026年目標</th><td>393.9</td><td>43.8</td><td>437.6</td></tr>
 <tr><th scope="row">7月 2026年実績</th><td>384.2</td><td>23.7</td><td>407.9</td></tr>
 <tr><th scope="row">7月 2025年実績</th><td>385.8</td><td>24.1</td><td>409.9</td></tr>
-<tr><th scope="row">7月 2026年目標</th><td>—</td><td>—</td><td>456.1</td></tr>
+<tr><th scope="row">7月 2026年目標</th><td>408.1</td><td>45.3</td><td>453.5</td></tr>
 <tr><th scope="row">8月 2026年実績</th><td>397.2</td><td>13.4</td><td>410.5</td></tr>
 <tr><th scope="row">8月 2025年実績</th><td>403.0</td><td>36.3</td><td>439.2</td></tr>
-<tr><th scope="row">8月 2026年目標</th><td>—</td><td>—</td><td>488.7</td></tr>
+<tr><th scope="row">8月 2026年目標</th><td>441.3</td><td>49.0</td><td>490.4</td></tr>
 <tr><th scope="row">9月 2026年実績</th><td>324.9</td><td>20.9</td><td>345.8</td></tr>
 <tr><th scope="row">9月 2025年実績</th><td>307.1</td><td>21.0</td><td>328.1</td></tr>
-<tr><th scope="row">9月 2026年目標</th><td>—</td><td>—</td><td>365.1</td></tr>
+<tr><th scope="row">9月 2026年目標</th><td>327.4</td><td>36.4</td><td>363.8</td></tr>
 <tr><th scope="row">10月 2026年実績</th><td>330.2</td><td>12.2</td><td>342.4</td></tr>
 <tr><th scope="row">10月 2025年実績</th><td>322.6</td><td>13.4</td><td>336.0</td></tr>
-<tr><th scope="row">10月 2026年目標</th><td>—</td><td>—</td><td>373.9</td></tr>
+<tr><th scope="row">10月 2026年目標</th><td>336.9</td><td>37.4</td><td>374.4</td></tr>
 <tr><th scope="row">11月 2026年実績</th><td>358.7</td><td>96.5</td><td>455.2</td></tr>
 <tr><th scope="row">11月 2025年実績</th><td>299.8</td><td>100.6</td><td>400.4</td></tr>
-<tr><th scope="row">11月 2026年目標</th><td>—</td><td>—</td><td>445.5</td></tr>
+<tr><th scope="row">11月 2026年目標</th><td>354.3</td><td>88.6</td><td>442.9</td></tr>
 <tr><th scope="row">12月 2026年実績</th><td>252.4</td><td>125.7</td><td>378.1</td></tr>
 <tr><th scope="row">12月 2025年実績</th><td>427.6</td><td>181.6</td><td>609.2</td></tr>
-<tr><th scope="row">12月 2026年目標</th><td>—</td><td>—</td><td>677.8</td></tr></tbody></table></div></details></figure><section id="sample-year-overview" class="sample-panel "><h2>本年の売上構成</h2><div class="sample-composition-panels"><section class="sample-sales-mix"><h3>技売・店販</h3><div class="sample-composition"><div class="sample-pie" style="--share:90.30918642198215%" aria-hidden="true"></div><dl class="sample-pie-key"><div><dt>技売</dt><dd>90.3% <small>4,037.6万円</small></dd></div><div><dt>店販</dt><dd>9.7% <small>433.3万円</small></dd></div></dl></div></section><section class=""><h3>平日・土日祝</h3><div class="sample-composition"><div class="sample-pie" style="--share:46.26289583187779%" aria-hidden="true"></div><dl class="sample-pie-key"><div><dt>平日</dt><dd>46.3% <small>2,068.4万円</small></dd></div><div><dt>土日祝</dt><dd>53.7% <small>2,402.5万円</small></dd></div></dl></div></section></div></section><section class="sample-panel "><h2>年間目標と総売上</h2><div class="sample-annual-chart"><p>2026年の年間目標達成率 <strong>84.8%</strong></p><div class="sample-progress-track" aria-hidden="true"><span style="--progress:84.79283448275862%"></span></div></div><div class="actual-table-wrap"><table class="sample-table"><thead><tr><th scope="col">対象年</th><th scope="col">年間目標（万円）</th><th scope="col">総売上（万円）</th></tr></thead><tbody><tr><th scope="row">2026年・12月20日まで</th><td>5,272.7</td><td>4,470.9</td></tr>
+<tr><th scope="row">12月 2026年目標</th><td>510.1</td><td>170.0</td><td>680.2</td></tr></tbody></table></div></details></figure><section id="sample-year-overview" class="sample-panel "><h2>本年の売上構成</h2><div class="sample-composition-panels"><section class="sample-sales-mix"><h3>技売・店販</h3><div class="sample-composition"><div class="sample-pie" style="--share:90.30918642198215%" aria-hidden="true"></div><dl class="sample-pie-key"><div><dt>技売</dt><dd>90.3% <small>4,037.6万円</small></dd></div><div><dt>店販</dt><dd>9.7% <small>433.3万円</small></dd></div></dl></div></section><section class=""><h3>平日・土日祝</h3><div class="sample-composition"><div class="sample-pie" style="--share:46.26289583187779%" aria-hidden="true"></div><dl class="sample-pie-key"><div><dt>平日</dt><dd>46.3% <small>2,068.4万円</small></dd></div><div><dt>土日祝</dt><dd>53.7% <small>2,402.5万円</small></dd></div></dl></div></section></div></section><section class="sample-panel "><h2>年間目標と総売上</h2><div class="sample-annual-chart"><p>2026年の年間目標達成率 <strong>84.8%</strong></p><div class="sample-progress-track" aria-hidden="true"><span style="--progress:84.79283448275862%"></span></div></div><div class="actual-table-wrap"><table class="sample-table"><thead><tr><th scope="col">対象年</th><th scope="col">年間目標（万円）</th><th scope="col">総売上（万円）</th></tr></thead><tbody><tr><th scope="row">2026年・12月20日まで</th><td>5,272.7</td><td>4,470.9</td></tr>
 <tr><th scope="row">2025年・12月末まで</th><td>5,454.5</td><td>4,738.8</td></tr></tbody></table></div></section></div>
+      </div>
+      <section class="sample-panel actual-year-reference" data-dashboard-year="2027" hidden>
+        <h2>2027年の売上は未入力です</h2>
+        <h3>前年の月別売上（2026年・万円）</h3>
+        <div class="sample-chart-key"><span class="current service">技売</span><span class="current retail">店販</span></div>
+        <div class="actual-sales-reference" data-reference-chart=".sample-sales-chart"></div>
+      </section>
 </section>
 <section id="sample-customers" role="tabpanel" aria-labelledby="sample-customers-tab" hidden>
+      <div data-dashboard-year="2026">
 <div class="sample-metrics sample-customer-metrics"><article class="sample-metric"><h2>延べ来店数</h2><p class="sample-value">4,404<span>人</span></p><p class="sample-caption">前年 4,785人</p></article><article class="sample-metric"><h2>新規来店数</h2><p class="sample-value">559<span>人</span></p><p class="sample-caption">前年 731人</p></article><article class="sample-metric"><h2>再来店数</h2><p class="sample-value">3,845<span>人</span></p><p class="sample-caption">前年 4,054人</p></article><article class="sample-metric"><h2>総客係数</h2><p class="sample-value">2.82<span></span></p><p class="sample-caption">前年 3.07</p></article></div>
 <section id="sample-new-customer-share" class="sample-panel "><h2>新規・再来の内訳</h2><div class="actual-table-wrap"><table class="sample-table"><thead><tr><th scope="col">年</th><th scope="col">新規</th><th scope="col">再来</th><th scope="col">延べ来店数</th><th scope="col">新規比</th></tr></thead><tbody><tr><th scope="row">2026年</th><td>559</td><td>3,845</td><td>4,404</td><td>12.7%</td></tr>
 <tr><th scope="row">2025年</th><td>731</td><td>4,054</td><td>4,785</td><td>15.3%</td></tr></tbody></table></div></section>
@@ -112,9 +141,18 @@
 <div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div class="sample-chart-months"><div role="group" aria-label="4月、2026年 22.1%、2025年 46.0%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:22.1%" data-amount="22.1%"></div><div class="sample-bar previous" style="--height:46%" data-amount="46.0%"></div></div><div class="sample-chart-month-label">4月</div></div><div role="group" aria-label="5月、2026年 34.0%、2025年 32.8%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:34%" data-amount="34.0%"></div><div class="sample-bar previous" style="--height:32.800000000000004%" data-amount="32.8%"></div></div><div class="sample-chart-month-label">5月</div></div><div role="group" aria-label="6月、2026年 34.0%、2025年 24.4%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:34%" data-amount="34.0%"></div><div class="sample-bar previous" style="--height:24.4%" data-amount="24.4%"></div></div><div class="sample-chart-month-label">6月</div></div></div></div>
 <div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div class="sample-chart-months"><div role="group" aria-label="7月、2026年 41.8%、2025年 41.3%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:41.8%" data-amount="41.8%"></div><div class="sample-bar previous" style="--height:41.3%" data-amount="41.3%"></div></div><div class="sample-chart-month-label">7月</div></div><div role="group" aria-label="8月、2026年 34.5%、2025年 38.9%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:34.5%" data-amount="34.5%"></div><div class="sample-bar previous" style="--height:38.9%" data-amount="38.9%"></div></div><div class="sample-chart-month-label">8月</div></div><div role="group" aria-label="9月、2026年 43.4%、2025年 34.2%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:43.4%" data-amount="43.4%"></div><div class="sample-bar previous" style="--height:34.2%" data-amount="34.2%"></div></div><div class="sample-chart-month-label">9月</div></div></div></div>
 <div class="sample-sales-plot"><div class="sample-chart-axis" aria-hidden="true"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div class="sample-chart-months"><div role="group" aria-label="10月、2026年 45.0%、2025年 33.5%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:45%" data-amount="45.0%"></div><div class="sample-bar previous" style="--height:33.5%" data-amount="33.5%"></div></div><div class="sample-chart-month-label">10月</div></div><div role="group" aria-label="11月、2026年 47.4%、2025年 30.2%"><div class="sample-bars" aria-hidden="true"><div class="sample-bar current" style="--height:47.4%" data-amount="47.4%"></div><div class="sample-bar previous" style="--height:30.2%" data-amount="30.2%"></div></div><div class="sample-chart-month-label">11月</div></div><div role="group" aria-label="12月、2026年 データなし、2025年 29.2%"><div class="sample-bars" aria-hidden="true"><div class="actual-no-bar"></div><div class="sample-bar previous" style="--height:29.2%" data-amount="29.2%"></div></div><div class="sample-chart-month-label">12月</div></div></div></div></section>
+      </div>
+      <section class="sample-panel actual-year-reference" data-dashboard-year="2027" hidden>
+        <h2>2027年の顧客データは未入力です</h2>
+        <h3>前年の月別の延べ来店数（2026年・人）</h3>
+        <div data-reference-chart="#sample-monthly-visits"></div>
+      </section>
 </section>
 <section id="sample-efficiency" role="tabpanel" aria-labelledby="sample-efficiency-tab" hidden>
-      <div class="sample-metrics two">
+      <section class="sample-panel actual-productivity-status" data-dashboard-year="2027" hidden>
+        <h2>2027年の生産性データは未入力です</h2>
+      </section>
+      <div class="sample-metrics two" data-dashboard-year="2026">
         <article class="sample-metric">
           <h2>時間生産性（技売）</h2><p class="sample-value">2,672<span>円/時</span></p><p class="sample-caption">前年 2,822円/時</p>
  <div class="sample-metric-bars" aria-hidden="true"><span>本年</span><i style="--width:66.788781201026%"></i><span>前年</span><i style="--width:70.55924633132032%"></i></div>
@@ -126,8 +164,9 @@
       </div>
       <section class="sample-panel" id="sample-monthly-productivity">
         <div class="sample-productivity-header">
-          <h2>月別の生産性指標</h2>
-          <label>対象年 <select id="sample-productivity-year"><option value="2026">2026年</option><option value="2025">2025年</option></select></label>
+          <h2 data-dashboard-year="2026">月別の生産性指標</h2>
+          <h2 data-dashboard-year="2027" hidden>前年の月別の生産性指標（2026年）</h2>
+          <label data-dashboard-year="2026">月別指標の年 <select id="sample-productivity-year"><option value="2026">2026年</option><option value="2025">2025年</option></select></label>
         </div>
         <section class="actual-staff" aria-labelledby="actual-staff-heading"><h3 id="actual-staff-heading">スタッフ数</h3><dl id="actual-staff-counts" aria-live="polite"></dl></section>
         <div id="sample-productivity-charts" class="sample-productivity-charts" aria-live="polite"></div>
@@ -174,6 +213,16 @@
   #sales-analysis-sample .sample-period { font-variant-numeric: tabular-nums; font-size: .83rem; }
   #sales-analysis-sample .sample-period span { color: var(--header-quiet); }
   #sales-analysis-sample .sample-tag { color: var(--header-ink); border: 1px solid var(--header-quiet); border-radius: 6px; padding: 4px 8px; font-size: .73rem; }
+  #sales-analysis-sample .actual-header-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  #sales-analysis-sample .actual-header-actions label { font-size: .83rem; }
+  #sales-analysis-sample .actual-header-actions select { min-height: 38px; padding: 4px 8px; border: 1px solid var(--header-quiet); border-radius: 6px; font: inherit; color: var(--ink); background: var(--surface); }
+  #sales-analysis-sample .actual-year-reference h3 { margin-block: 16px 22px; }
+  #sales-analysis-sample .actual-year-reference { --plot-height: clamp(112px, 23vw, 176px); }
+  #sales-analysis-sample .actual-sales-reference { --plot-height: clamp(120px, 25vw, 218px); }
+  #sales-analysis-sample .actual-sales-reference { margin-top: 12px; }
+  #sales-analysis-sample .actual-year-reference :is(.sample-bars, .sample-bar-labels) { grid-template-columns: min(65%, 62px); }
+  #sales-analysis-sample .actual-year-reference .actual-missing-bar { color: var(--quiet); text-align: center; }
+  #sales-analysis-sample .actual-productivity-status { margin-bottom: 12px; }
   #sales-analysis-sample .sample-body { padding: 0 clamp(12px, 4vw, 34px) 23px; }
   #sales-analysis-sample .sample-nav { display: flex; flex-wrap: wrap; gap: 2px 12px; border-bottom: 1px solid var(--line); margin-bottom: 17px; }
   #sales-analysis-sample .sample-nav button { background: transparent; color: var(--quiet); font: inherit; font-size: .82rem; font-weight: 650; border: 0; border-bottom: 3px solid transparent; padding: 7px 5px; min-height: 44px; }
@@ -223,9 +272,22 @@
   #sales-analysis-sample .sample-chart-months::before { content: ""; position: absolute; inset: 0 0 auto; height: var(--plot-height); border-bottom: 1px solid var(--line); background: linear-gradient(to bottom, var(--line) 1px, transparent 1px) top / 100% 25% repeat-y; }
   #sales-analysis-sample .sample-bars, #sales-analysis-sample .sample-bar-labels { display: grid; grid-template-columns: repeat(3, min(29%, 46px)); justify-content: center; gap: clamp(2px, .7vw, 6px); }
   #sales-analysis-sample .sample-bars { height: var(--plot-height); grid-template-rows: minmax(0, 1fr); align-items: end; position: relative; }
-  #sales-analysis-sample .sample-bar { position: relative; border-radius: 3px 3px 0 0; height: var(--height); background: linear-gradient(to bottom, var(--retail-fill) 0 var(--retail-share), var(--service-fill) var(--retail-share) 100%); }
+  #sales-analysis-sample .sample-bar { position: relative; border-radius: 3px 3px 0 0; height: var(--height); background: var(--service-fill); }
+  #sales-analysis-sample .sample-bar::after { content: ""; position: absolute; inset: 0 0 auto; height: var(--retail-share, 0%); border-radius: 3px 3px 0 0; background: var(--retail-fill); }
   #sales-analysis-sample .sample-bar-labels { padding-top: 4px; color: var(--quiet); text-align: center; white-space: nowrap; font-size: clamp(.55rem, 1.3vw, .73rem); }
-  #sales-analysis-sample .sample-bar::before { content: attr(data-amount); position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); padding-bottom: 2px; color: var(--ink); font-size: clamp(.625rem, 1.5vw, .78rem); font-weight: 670; }
+  #sales-analysis-sample .actual-sales-plots { overflow-x: auto; padding: 7px 0 4px; }
+  #sales-analysis-sample .actual-sales-plots .sample-sales-plot { min-width: 385px; }
+  #sales-analysis-sample .actual-sales-plots .sample-chart-months { column-gap: 8px; }
+  #sales-analysis-sample .actual-sales-plots :is(.sample-bars, .sample-bar-labels) { width: min(100%, 186px); margin-inline: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  #sales-analysis-sample :is(.actual-sales-plots, .actual-sales-reference) .sample-bar-labels { font-size: .69rem; }
+  #sales-analysis-sample .actual-bar-label { display: grid; justify-items: center; gap: 2px; min-width: 0; }
+  #sales-analysis-sample .actual-bar-year { display: grid; align-content: start; min-height: 2.6em; line-height: 1.25; }
+  #sales-analysis-sample .actual-bar-year small { font-size: inherit; font-weight: 700; }
+  #sales-analysis-sample .actual-bar-service, #sales-analysis-sample .actual-bar-retail { color: var(--ink); font-weight: 650; line-height: 1.2; }
+  #sales-analysis-sample .actual-bar-service { border-bottom: 2px solid var(--service-fill); }
+  #sales-analysis-sample .actual-bar-retail { border-bottom: 2px solid var(--retail-fill); }
+  #sales-analysis-sample .actual-sales-reference .actual-bar-year { min-height: auto; }
+  #sales-analysis-sample .sample-bar::before { content: attr(data-amount); position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); padding-bottom: 2px; color: var(--ink); font-size: clamp(.625rem, 1.5vw, .78rem); font-weight: 670; white-space: nowrap; }
   #sales-analysis-sample .sample-month-detail { display: grid; justify-items: center; gap: 3px; padding: 7px 1px 0; color: var(--quiet); font-size: clamp(.64rem, 1.55vw, .78rem); white-space: nowrap; }
   #sales-analysis-sample .sample-month-detail strong { color: var(--ink); font-size: .82rem; }
   #sales-analysis-sample .sample-yoy { color: var(--brand); background: var(--tint); border-radius: 4px; padding: 2px 4px; font-weight: 700; }
@@ -253,8 +315,6 @@
   #sales-analysis-sample .sample-monthly-comparison { --plot-height: clamp(112px, 23vw, 176px); }
   #sales-analysis-sample .sample-monthly-comparison .sample-sales-plot { margin-top: 22px; grid-template-columns: 2.65em minmax(0, 1fr); }
   #sales-analysis-sample .sample-monthly-comparison .sample-bars { grid-template-columns: repeat(2, min(42%, 46px)); }
-  #sales-analysis-sample .sample-monthly-comparison .sample-bar { background: var(--service-fill); }
-  #sales-analysis-sample .sample-monthly-comparison .sample-bar::before { white-space: nowrap; }
   #sales-analysis-sample .sample-chart-month-label { text-align: center; font-size: .78rem; color: var(--quiet); padding-top: 5px; }
   #sales-analysis-sample .sample-capacity-chart .sample-chart-months::after { content: ""; position: absolute; inset: calc(var(--plot-height) / 2) 0 auto; border-top: 1px dashed var(--quiet); pointer-events: none; }
   #sales-analysis-sample .sample-rolling-customers th[scope="colgroup"] { text-align: center; }
@@ -326,6 +386,8 @@
   (() => {
     const root = document.getElementById("sales-analysis-sample");
     const tabs = [...root.querySelectorAll('[role="tab"]')];
+    const dashboardYear = root.querySelector("#actual-dashboard-year");
+    const yearSections = root.querySelectorAll("[data-dashboard-year]");
     function selectTab(activeTab) {
       for (const tab of tabs) {
         const selected = tab === activeTab;
@@ -398,8 +460,44 @@
       { title: "CPA（新規顧客獲得単価）", unit: "円", max: 9000, series: [{ label: "CPA" }], value: (month) => month[6] },
     ];
 
+    function buildReferenceCharts() {
+      for (const target of root.querySelectorAll("[data-reference-chart]")) {
+        const chart = root.querySelector(target.dataset.referenceChart);
+        for (const sourcePlot of chart.querySelectorAll(".sample-sales-plot")) {
+          const plot = sourcePlot.cloneNode(true);
+          for (const group of plot.querySelectorAll('[role="group"]')) {
+            const bars = group.querySelector(".sample-bars");
+            const actual = bars.querySelector(".sample-bar.current");
+            if (actual) {
+              bars.replaceChildren(actual);
+            } else {
+              const missing = document.createElement("span");
+              missing.className = "actual-missing-bar";
+              missing.textContent = "—";
+              bars.replaceChildren(missing);
+            }
+
+            const [actualLabel] = group.getAttribute("aria-label").split("、2025年", 1);
+            group.setAttribute("aria-label", actualLabel);
+            const labels = group.querySelector(".sample-bar-labels");
+            const previousYearLabel = labels?.querySelector(".current");
+            if (previousYearLabel) labels.replaceChildren(previousYearLabel);
+            const detail = group.querySelector(".sample-month-detail");
+            if (detail) {
+              const monthLabel = document.createElement("div");
+              monthLabel.className = "sample-chart-month-label";
+              monthLabel.textContent = detail.querySelector("strong").textContent;
+              detail.replaceWith(monthLabel);
+            }
+          }
+          target.append(plot);
+        }
+      }
+    }
+
     function renderProductivity() {
-      const months = productivityData[productivityYear.value];
+      const year = dashboardYear.value === "2027" ? "2026" : productivityYear.value;
+      const months = productivityData[year];
       staffCounts.innerHTML = months.map(([staff], index) => {
         const count = staff == null ? "—" : integer.format(staff) + "人";
         return "<div><dt>" + (index + 1) + "月</dt><dd>" + count + "</dd></div>";
@@ -422,8 +520,19 @@
       }).join("");
     }
 
+    function selectDashboardYear() {
+      const year = dashboardYear.value;
+      for (const section of yearSections) {
+        section.hidden = section.dataset.dashboardYear !== year;
+      }
+      document.title = `経営ダッシュボード ${year}年`;
+      renderProductivity();
+    }
+
+    buildReferenceCharts();
+    dashboardYear.addEventListener("change", selectDashboardYear);
     productivityYear.addEventListener("change", renderProductivity);
-    renderProductivity();
+    selectDashboardYear();
   })();
 </script>
 </main></body></html>
